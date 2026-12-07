@@ -1,0 +1,51 @@
+# Secrets: only the sanitized template may be tracked.
+.env
+.env.*
+!.env.example
+**/secrets.toml
+credentials*.json
+service-account*.json
+*.pem
+*.key
+*.p12
+
+# Real or generated datasets and local state.
+/data/
+/datasets/
+/local_data/
+/snapshots/
+*.csv
+*.tsv
+*.csv.gz
+*.parquet
+*.feather
+*.arrow
+*.jsonl
+*.db
+*.sqlite
+*.sqlite3
+
+# Environments, caches, and generated artifacts.
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.tools/
+.scan/
+reports/
+artifacts/
+outputs/
+*.joblib
+*.pkl
+
+# Local UI/editor/OS state.
+.streamlit/secrets.toml
+.streamlit/cache/
+.DS_Store
+.idea/
+.vscode/
